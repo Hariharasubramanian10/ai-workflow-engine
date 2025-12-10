@@ -1,0 +1,15 @@
+# AI Workflow Engine
+
+A lightweight, pure Python graph engine for building agent workflows.
+Built with **FastAPI** and **Python 3**.
+
+## Features
+- **Graph Engine:** Supports nodes (functions), edges, and conditional branching.
+- **State Management:** Uses Pydantic to ensure clean state transitions.
+- **Looping:** Supports cyclic graphs (e.g., refining code until quality threshold is met).
+- **API:** Exposes endpoints to trigger workflows.
+
+## How to Run
+1. Install dependencies:
+   ```bash
+   pip install fastapi uvicorn
